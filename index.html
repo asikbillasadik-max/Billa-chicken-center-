@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>Billa Chicken Center | Fresh Meat & Eggs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">BC</span><span><b>BILLA</b><small>CHICKEN CENTER</small></span></a>
+  <nav><a href="#products">পণ্য</a><a href="#delivery">ডেলিভারি</a><a href="#contact">যোগাযোগ</a></nav>
+  <button class="cart-pill" id="openCart">কার্ট <span id="cartCount">0</span></button>
+</header>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">FRESH • CLEAN • QUALITY</span>
+    <h1>তাজা মাংস ও ডিম,<br><em>আপনার দরজায়!</em></h1>
+    <p>বিশ্বস্ত মান, পছন্দমতো কাটিং এবং সহজ WhatsApp অর্ডার।</p>
+    <a class="primary-btn" href="#products">এখনই অর্ডার করুন <span>↗</span></a>
+    <div class="hero-points"><span>✓ প্রতিদিন ৭টা–রাত ৯টা</span><span>✓ হোম ডেলিভারি ও দোকান থেকে সংগ্রহ</span></div>
+  </div>
+  <div class="hero-art"><img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=1100&q=85" alt="Fresh meat selection"><div class="fresh-stamp">FRESH<br><b>DAILY</b></div></div>
+</section>
+<main>
+  <section class="section-head" id="products"><div><span class="eyebrow">OUR PRODUCTS</span><h2>আজকের পছন্দ বেছে নিন</h2><p>পণ্যে ক্লিক করে বিস্তারিত ও অপশন নির্বাচন করুন।</p></div><span class="live-dot">● অর্ডার নেওয়া হচ্ছে</span></section>
+  <div class="category-row"><button class="cat active" data-cat="all">সব পণ্য</button><button class="cat" data-cat="chicken">মুরগি</button><button class="cat" data-cat="mutton">খাসি</button><button class="cat" data-cat="eggs">ডিম</button></div>
+  <div id="productGrid" class="product-grid"><div class="loading">পণ্য লোড হচ্ছে...</div></div>
+  <section class="delivery-band" id="delivery"><div><span class="eyebrow">DELIVERY INFORMATION</span><h2>সহজ অর্ডার, সহজ ডেলিভারি</h2><p>২ কেজির বেশি মাংসের অর্ডারে ফ্রি ডেলিভারি। ২ কেজি বা তার কম হলে ₹৩০ ডেলিভারি চার্জ।</p></div><div class="delivery-badge">FREE<br><small>DELIVERY</small><b>2 KG+</b></div></section>
+  <section class="contact-strip" id="contact"><div><span class="eyebrow">VISIT OUR STORE</span><h2>Billa Chicken Center</h2><p>Vill. Mamudpur, Pingaleshwar More, PO Jangalpur, PS Baduria,<br>North 24 Parganas, West Bengal – 743438</p></div><a class="outline-btn" href="https://wa.me/919239102755" target="_blank">WhatsApp: 9239102755 ↗</a></section>
+</main>
+<footer><span>© <span id="year"></span> Billa Chicken Center</span><span>Freshness you can trust.</span><a href="admin.html">Admin</a></footer>
+
+<div class="modal-backdrop" id="productModal"><div class="modal product-modal"><button class="close" data-close="productModal">×</button><div id="productDetail"></div></div></div>
+<div class="modal-backdrop" id="cartModal"><div class="modal checkout-modal"><button class="close" data-close="cartModal">×</button><div id="checkoutContent"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
